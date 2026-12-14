@@ -1,3 +1,11 @@
+# 1.1.0 (2026-12-14)
+
+
+### Features
+
+* a build from source uploads to the local dev site, the installed release to the live site (a2140da)
+* read imprints and the imprint on each weapon (snapshot schema 4) (a18fedd)
+
 # 1.0.0 (2026-12-13)
 
 
