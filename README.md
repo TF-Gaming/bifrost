@@ -5,7 +5,9 @@
 Bifrost runs quietly in your system tray while you play, and its window shows what it is doing. It keeps your heroes, weapons, armour, jewels,
 pantheon, level stars and best runs, summon pity, account level, realm reputation and your currencies and items (gold,
 rubies, energy, spirits, alchemy stones, Godsteel and the rest), and your quests (progress missions, daily, weekly
-and monthly quests, and login calendars such as Ryven's Chosen) up to date on your
+and monthly quests, and login calendars such as Ryven's Chosen), your Arena standing (honour, rank, defence team
+and recent battles) and your Pantheon boss attempts (your best damage and team each day, and the rewards waiting for
+you) up to date on your
 Bifrost account, so you don't have to type in your roster by hand.
 
 Bifrost is unofficial and fan-made. It is not affiliated with or endorsed by Fateless Ltd or Godforge.

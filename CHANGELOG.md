@@ -1,3 +1,11 @@
+# 1.2.0 (2026-12-14)
+
+
+### Features
+
+* read the player's Arena standing, defence and recent battles (snapshot schema 5) (7ef32ca)
+* read the player's Pantheon boss attempts, claims, trial and pending rewards (snapshot schema 6) (8144395)
+
 # 1.1.0 (2026-12-14)
 
 
