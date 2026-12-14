@@ -1,3 +1,10 @@
+# 1.3.0 (2026-12-14)
+
+
+### Features
+
+* read fights, attempts, bounty hits, Tower of Strife, hero XP and skills, power and summons today (snapshot schema 7) (89ffa22)
+
 # 1.2.0 (2026-12-14)
 
 

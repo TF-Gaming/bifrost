@@ -6,8 +6,8 @@ Bifrost runs quietly in your system tray while you play, and its window shows wh
 pantheon, level stars and best runs, summon pity, account level, realm reputation and your currencies and items (gold,
 rubies, energy, spirits, alchemy stones, Godsteel and the rest), and your quests (progress missions, daily, weekly
 and monthly quests, and login calendars such as Ryven's Chosen), your Arena standing (honour, rank, defence team
-and recent battles) and your Pantheon boss attempts (your best damage and team each day, and the rewards waiting for
-you) up to date on your
+and recent battles), your Pantheon boss attempts (your best damage and team each day, and the rewards waiting for
+you), your recent fights, attempts per stage, gold dungeon hits and Tower of Strife progress up to date on your
 Bifrost account, so you don't have to type in your roster by hand.
 
 Bifrost is unofficial and fan-made. It is not affiliated with or endorsed by Fateless Ltd or Godforge.
