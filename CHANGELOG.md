@@ -1,3 +1,10 @@
+## 1.3.1 (2026-12-14)
+
+
+### Bug Fixes
+
+* follow the player when they switch accounts in the game (18313a5)
+
 # 1.3.0 (2026-12-14)
 
 
