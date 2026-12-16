@@ -1,3 +1,10 @@
+# 1.5.0 (2026-12-16)
+
+
+### Features
+
+* Quit and Check for updates in the tray menu (6fefbed)
+
 # 1.4.0 (2026-12-16)
 
 
