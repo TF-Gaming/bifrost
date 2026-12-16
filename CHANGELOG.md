@@ -1,3 +1,15 @@
+# 1.4.0 (2026-12-16)
+
+
+### Bug Fixes
+
+* send only pantheon-level and temporary boosts, never a subscription's (fe85f0a)
+
+
+### Features
+
+* read Gauntlet saves, the Rift and active boosts (snapshot schema 8) (a4a37d0)
+
 ## 1.3.1 (2026-12-14)
 
 
