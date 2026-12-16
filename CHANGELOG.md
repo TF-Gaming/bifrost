@@ -1,3 +1,10 @@
+## 1.5.1 (2026-12-16)
+
+
+### Bug Fixes
+
+* read only the game modes that are open in Beta 2 (d976de7)
+
 # 1.5.0 (2026-12-16)
 
 

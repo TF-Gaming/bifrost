@@ -7,7 +7,7 @@ pantheon, level stars and best runs, summon pity, account level, realm reputatio
 rubies, energy, spirits, alchemy stones, Godsteel and the rest), and your quests (progress missions, daily, weekly
 and monthly quests, and login calendars such as Ryven's Chosen), your Arena standing (honour, rank, defence team
 and recent battles), your Pantheon boss attempts (your best damage and team each day, and the rewards waiting for
-you), your recent fights, attempts per stage, gold dungeon hits and Tower of Strife progress up to date on your
+you), your recent fights, attempts per stage and gold dungeon hits up to date on your
 Bifrost account, so you don't have to type in your roster by hand.
 
 Bifrost is unofficial and fan-made. It is not affiliated with or endorsed by Fateless Ltd or Godforge.
