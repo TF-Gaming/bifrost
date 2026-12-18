@@ -1,3 +1,11 @@
+# 1.6.0 (2026-12-18)
+
+
+### Features
+
+* Bifrost has its own logo, the bridge gate (f60e88f)
+* the Bifrost installer shows the bridge gate (d1f2021)
+
 ## 1.5.1 (2026-12-16)
 
 
